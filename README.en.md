@@ -6,8 +6,8 @@
 
 ### Free Tools (23)
 
-- [Cloudflare Email Sending 进免费套餐：Workers 免搭服务器直发邮件（Beta，仅已验邮箱）＋免费发信方案对比](https://www.aiworkhard.com/a/164) `已核实 · 免费（Beta）` — Cloudflare 于 2026-11-24 把 Email Sending（Beta）纳入 Workers 免费计划：可通过 Workers binding / REST AP… · 11-25
-- [开源直播数字人盘点：LiveTalking / OpenTalking / MuseTalk / Open-LLM-VTuber / Linly-Talker（免费开播）](https://www.aiworkhard.com/a/163) `已核实 · 开源免费` — 盘点能直接拿来免费开播的开源直播数字人方案（按成熟度排序）：首选 LiveTalking（实时流式数字人，四模型+WebRTC/RTMP 推流，带 24h 无人直播方案）；要长期做… · 11-25
+- [Cloudflare Email Sending 进免费套餐：Workers 免搭服务器直发邮件（Beta，仅已验邮箱）＋免费发信方案对比](https://www.aiworkhard.com/a/153) `已核实 · 免费（Beta）` — Cloudflare 于 2026-11-24 把 Email Sending（Beta）纳入 Workers 免费计划：可通过 Workers binding / REST AP… · 11-25
+- [开源直播数字人盘点：LiveTalking / OpenTalking / MuseTalk / Open-LLM-VTuber / Linly-Talker（免费开播）](https://www.aiworkhard.com/a/152) `已核实 · 开源免费` — 盘点能直接拿来免费开播的开源直播数字人方案（按成熟度排序）：首选 LiveTalking（实时流式数字人，四模型+WebRTC/RTMP 推流，带 24h 无人直播方案）；要长期做… · 11-25
 - [中国电信 TeleAgent 免费云电脑：注册送一台 4 核 8G Windows 云机](https://www.aiworkhard.com/a/143) `已核实 · 限时免费` — 中国电信星辰超级智能体 TeleAgent 的网页端正在限时免费体验：手机号注册登录，就送一台专属 Windows 云电脑（多方实测 4 核 8G），在网页对话框里给 AI 派活，… · 11-23
 - [TELUS Digital 中文广告评估员：远程兼职，时薪约 6.81 美元](https://www.aiworkhard.com/a/141) `已核实 · 时薪 $6.81` — TELUS Digital（加拿大电信 TELUS 旗下，原 TELUS International）AI Community 的兼职远程岗：给网上广告打分，评广告和搜索词的相关性… · 11-21
 - [Adobe for Startups · 初创团队免费 12 个月三件套：Firefly Pro Plus＋Acrobat Studio＋Semrush](https://www.aiworkhard.com/a/131) `已核实 · 免卡（限初创公司）` — Adobe 11 月 2 日上线 Adobe for Startups 计划：符合条件的初创团队免费 12 个月用 Firefly Pro Plus（文生图/视频/音频，含网页版与… · 11-16
