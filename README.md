@@ -4,10 +4,11 @@
 
 > 免费开源工具精选 · 资料整理自 **AI很忙**。
 > 完整清单（全部分类）见主仓库：[aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **23** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **24** 条
 
-### 免费工具大全（23 条）
+### 免费工具大全（24 条）
 
+- [temp.tf · 免费临时邮箱（一次性收信）：Outlook/Gmail/edu 均免注册免密码 · 必达](https://www.aiworkhard.com/a/169) `已核实 · 免注册` — temp.tf 免费临时邮箱（一次性收信）：不用注册、不用密码，进去挑一个域名（outlook / hotmail / gmail / edu）就生成一个临时收信地址；用它去注册、… · 12-04
 - [Cloudflare Email Sending 进免费套餐：Workers 免搭服务器直发邮件（Beta，仅已验邮箱）＋免费发信方案对比](https://www.aiworkhard.com/a/153) `已核实 · 免费（Beta）` — Cloudflare 于 2026-11-24 把 Email Sending（Beta）纳入 Workers 免费计划：可通过 Workers binding / REST AP… · 11-25
 - [开源直播数字人盘点：LiveTalking / OpenTalking / MuseTalk / Open-LLM-VTuber / Linly-Talker（免费开播）](https://www.aiworkhard.com/a/152) `已核实 · 开源免费` — 盘点能直接拿来免费开播的开源直播数字人方案（按成熟度排序）：首选 LiveTalking（实时流式数字人，四模型+WebRTC/RTMP 推流，带 24h 无人直播方案）；要长期做… · 11-25
 - [中国电信 TeleAgent 免费云电脑：注册送一台 4 核 8G Windows 云机](https://www.aiworkhard.com/a/143) `已核实 · 限时免费` — 中国电信星辰超级智能体 TeleAgent 的网页端正在限时免费体验：手机号注册登录，就送一台专属 Windows 云电脑（多方实测 4 核 8G），在网页对话框里给 AI 派活，… · 11-23
