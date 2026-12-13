@@ -4,10 +4,11 @@
 
 > 免费开源工具精选 · 资料整理自 **AI很忙**。
 > 完整清单（全部分类）见主仓库：[aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **25** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **26** 条
 
-### 免费工具大全（25 条）
+### 免费工具大全（26 条）
 
+- [Monid · AI agent 工具路由器：Reddit/TikTok/YouTube 每天 200 次免费，$1 额度免卡，4,500+ 工具一个 key](https://www.aiworkhard.com/a/178) `已核实 · 免卡` — Monid 是 AI agent 的工具路由器：OpenRouter 路由模型，Monid 路由工具调用。一个 key、一个余额，调 4,500+ 个工具（112 家供应商，目录页… · 12-12
 - [Editkin · 免费自动剪辑：连 Claude Code / Codex 说句话就剪好片，永久商用免卡](https://www.aiworkhard.com/a/173) `已核实 · 免卡` — Editkin 是本地视频剪辑器（时间线可编辑）：装好后点“让 AI 帮我剪片”，连上你自己的 Claude Code 或 Codex，直接说想剪什么，AI 就通过本地 MCP 工… · 12-07
 - [temp.tf · 免费临时邮箱（一次性收信）：Outlook/Gmail/edu 均免注册免密码 · 必达](https://www.aiworkhard.com/a/169) `已核实 · 免注册` — temp.tf 免费临时邮箱（一次性收信）：不用注册、不用密码，进去挑一个域名（outlook / hotmail / gmail / edu）就生成一个临时收信地址；用它去注册、… · 12-07
 - [Cloudflare Email Sending 进免费套餐：Workers 免搭服务器直发邮件（Beta，仅已验邮箱）＋免费发信方案对比](https://www.aiworkhard.com/a/153) `已核实 · 免费（Beta）` — Cloudflare 于 2026-11-24 把 Email Sending（Beta）纳入 Workers 免费计划：可通过 Workers binding / REST AP… · 11-25
