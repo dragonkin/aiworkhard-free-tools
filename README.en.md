@@ -2,10 +2,11 @@
 
 > Free open-source tools · curated by **AI很忙 (AI Hustle)**.
 > Full multi-category list: [aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **27** entries
+> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **28** entries
 
-### Free Tools (27)
+### Free Tools (28)
 
+- [Anthropic 免费开源 11 个知识工作插件：Claude Cowork/Code 一键装，Apache-2.0](https://www.aiworkhard.com/a/195) `已核实 · Apache-2.0 开源` — Anthropic 把自家用的知识工作插件开源了：knowledge-work-plugins 仓库（38.4k stars、Apache-2.0），README 列 11 个插件… · 12-19
 - [NuboBot · 免费 AI 云电脑：免卡 Starter 档自备 Key 就能跑，地区限制先看清](https://www.aiworkhard.com/a/181) `已核实 · 免卡` — Siteglade 的 NuboBot 给每个机器人配一台云端电脑，带浏览器和文件系统，你关机它也能继续跑定时任务、查资料、整理文件、写代码。它有个真正的免费档 Starter：U… · 12-13
 - [Monid · AI agent 工具路由器：Reddit/TikTok/YouTube 每天 200 次免费，$1 额度免卡，4,500+ 工具一个 key](https://www.aiworkhard.com/a/178) `已核实 · 免卡` — Monid 是 AI agent 的工具路由器：OpenRouter 路由模型，Monid 路由工具调用。一个 key、一个余额，调 4,500+ 个工具（112 家供应商，目录页… · 12-12
 - [Editkin · 免费自动剪辑：连 Claude Code / Codex 说句话就剪好片，永久商用免卡](https://www.aiworkhard.com/a/173) `已核实 · 免卡` — Editkin 是本地视频剪辑器（时间线可编辑）：装好后点“让 AI 帮我剪片”，连上你自己的 Claude Code 或 Codex，直接说想剪什么，AI 就通过本地 MCP 工… · 12-07
