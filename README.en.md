@@ -2,10 +2,12 @@
 
 > Free open-source tools · curated by **AI很忙 (AI Hustle)**.
 > Full multi-category list: [aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **29** entries
+> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **31** entries
 
-### Free Tools (29)
+### Free Tools (31)
 
+- [Kernel 免费云浏览器：每月 $5 额度免卡，隐身+代理+验证码处理免费档全开](https://www.aiworkhard.com/a/204) `已核实 · 免卡` — Kernel 是给 AI agent 用的云浏览器，每个 Chromium 跑在独立微虚拟机里，Playwright/CDP/电脑控制/MCP 接入。官网文档定价：Free 档 $… · 12-22
+- [Unstructured 免费 API：注册送 $150 额度免卡，约 15,000 页 PDF 解析给 RAG 用](https://www.aiworkhard.com/a/203) `已核实 · 免卡` — Unstructured 是文档解析 API：把 PDF、Office、图片、音频、视频拆成结构化文本喂给 RAG 和 agent。官网定价页 Personal 档明文：一次性 $… · 12-22
 - [Steel 免费云浏览器：注册送 $30 额度免卡，约 300 浏览器小时给 AI agent 用](https://www.aiworkhard.com/a/201) `已核实 · 免卡` — Steel 是给 AI agent 用的云浏览器基础设施：API 开一个真实 Chromium 会话，Playwright/Puppeteer/CDP 直连，也能用 /scrape… · 12-21
 - [Anthropic 免费开源 11 个知识工作插件：Claude Cowork/Code 一键装，Apache-2.0](https://www.aiworkhard.com/a/195) `已核实 · Apache-2.0 开源` — Anthropic 把自家用的知识工作插件开源了：knowledge-work-plugins 仓库（38.4k stars、Apache-2.0），README 列 11 个插件… · 12-19
 - [NuboBot · 免费 AI 云电脑：免卡 Starter 档自备 Key 就能跑，地区限制先看清](https://www.aiworkhard.com/a/181) `已核实 · 免卡` — Siteglade 的 NuboBot 给每个机器人配一台云端电脑，带浏览器和文件系统，你关机它也能继续跑定时任务、查资料、整理文件、写代码。它有个真正的免费档 Starter：U… · 12-13
