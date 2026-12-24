@@ -4,10 +4,11 @@
 
 > 免费开源工具精选 · 资料整理自 **AI很忙**。
 > 完整清单（全部分类）见主仓库：[aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **31** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **32** 条
 
-### 免费工具大全（31 条）
+### 免费工具大全（32 条）
 
+- [Nutrient 免费文档 API：领 $500 额度免卡，约 50 万页 PDF 转 Markdown 给 RAG 用](https://www.aiworkhard.com/a/210) `已核实 · 免费额度` — Nutrient（原 PSPDFKit 团队）Data Extraction API 把 PDF、扫描件、图片、Office 文档抽成结构化数据和 Markdown，给 RAG 和… · 12-24
 - [Kernel 免费云浏览器：每月 $5 额度免卡，隐身+代理+验证码处理免费档全开](https://www.aiworkhard.com/a/204) `已核实 · 免卡` — Kernel 是给 AI agent 用的云浏览器，每个 Chromium 跑在独立微虚拟机里，Playwright/CDP/电脑控制/MCP 接入。官网文档定价：Free 档 $… · 12-22
 - [Unstructured 免费 API：注册送 $150 额度免卡，约 15,000 页 PDF 解析给 RAG 用](https://www.aiworkhard.com/a/203) `已核实 · 免卡` — Unstructured 是文档解析 API：把 PDF、Office、图片、音频、视频拆成结构化文本喂给 RAG 和 agent。官网定价页 Personal 档明文：一次性 $… · 12-22
 - [Steel 免费云浏览器：注册送 $30 额度免卡，约 300 浏览器小时给 AI agent 用](https://www.aiworkhard.com/a/201) `已核实 · 免卡` — Steel 是给 AI agent 用的云浏览器基础设施：API 开一个真实 Chromium 会话，Playwright/Puppeteer/CDP 直连，也能用 /scrape… · 12-21
