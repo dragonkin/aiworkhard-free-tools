@@ -2,10 +2,11 @@
 
 > Free open-source tools · curated by **AI很忙 (AI Hustle)**.
 > Full multi-category list: [aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **32** entries
+> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **33** entries
 
-### Free Tools (32)
+### Free Tools (33)
 
+- [Paradrop 免费大文件分享：单文件上限 1TB，浏览器加密、下载免账号，还能在线预览和转格式](https://www.aiworkhard.com/a/214) `已核实 · 免费开放` — Paradrop 是 2026 年 12 月中旬刚上线的新站，做免费大文件分享：官网写单文件上限 1.0 TB，整文件夹也能拖进去传；文件在浏览器里先加密再上传，下载的人不用注册账… · 12-25
 - [Nutrient 免费文档 API：领 $500 额度免卡，约 50 万页 PDF 转 Markdown 给 RAG 用](https://www.aiworkhard.com/a/210) `可用·免卡` — Nutrient（原 PSPDFKit 团队）Data Extraction API 把 PDF、扫描件、图片、Office 文档抽成结构化数据和 Markdown，给 RAG 和… · 12-24
 - [Kernel 免费云浏览器：每月 $5 额度免卡，隐身+代理+验证码处理免费档全开](https://www.aiworkhard.com/a/204) `可用·免卡` — Kernel 是给 AI agent 用的云浏览器，每个 Chromium 跑在独立微虚拟机里，Playwright/CDP/电脑控制/MCP 接入。官网文档定价：Free 档 $… · 12-22
 - [Unstructured 免费 API：注册送 $150 额度免卡，约 15,000 页 PDF 解析给 RAG 用](https://www.aiworkhard.com/a/203) `可用·免卡` — Unstructured 是文档解析 API：把 PDF、Office、图片、音频、视频拆成结构化文本喂给 RAG 和 agent。官网定价页 Personal 档明文：一次性 $… · 12-22
