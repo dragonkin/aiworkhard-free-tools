@@ -4,10 +4,13 @@
 
 > 免费开源工具精选 · 资料整理自 **AI很忙**。
 > 完整清单（全部分类）见主仓库：[aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **33** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **36** 条
 
-### 免费工具大全（33 条）
+### 免费工具大全（36 条）
 
+- [Confident AI 免费 LLM 评估：Forever $0 免卡，每周 5 次测试+每月 1GB trace](https://www.aiworkhard.com/a/223) `已核实 · 免卡` — Confident AI 是开源评估框架 DeepEval 背后的云平台：LLM 单元/回归测试、开发与 CI/CD 里跑评估、链路追踪（tracing）、提示词版本、云端数据集。… · 12-28
+- [Langfuse 免费 LLM 观测：每月 5 万 units 免卡，agent 每一步都记账，还能 MIT 自托管](https://www.aiworkhard.com/a/219) `已核实 · 免卡` — Langfuse 是开源的 LLM/agent 观测与评估平台：记录每次模型调用、工具调用、检索步骤的 trace（链路追踪），统计 Token 和成本，管理提示词版本，跑评估和数… · 12-27
+- [Firecrawl 免费抓网页 API：每月 1,000 credits 免卡，约 1,000 页或 500 次搜索给 agent 用](https://www.aiworkhard.com/a/218) `已核实 · 免卡` — Firecrawl 是给 AI agent 用的网页数据 API：把网页抓成干净的 Markdown/JSON（Scrape）、整站爬取（Crawl）、列站点地图（Map）、联网搜… · 12-27
 - [Paradrop 免费大文件分享：单文件上限 1TB，浏览器加密、下载免账号，还能在线预览和转格式](https://www.aiworkhard.com/a/214) `已核实 · 免费开放` — Paradrop 是 2026 年 12 月中旬刚上线的新站，做免费大文件分享：官网写单文件上限 1.0 TB，整文件夹也能拖进去传；文件在浏览器里先加密再上传，下载的人不用注册账… · 12-25
 - [Nutrient 免费文档 API：领 $500 额度免卡，约 50 万页 PDF 转 Markdown 给 RAG 用](https://www.aiworkhard.com/a/210) `可用·免卡` — Nutrient（原 PSPDFKit 团队）Data Extraction API 把 PDF、扫描件、图片、Office 文档抽成结构化数据和 Markdown，给 RAG 和… · 12-24
 - [Kernel 免费云浏览器：每月 $5 额度免卡，隐身+代理+验证码处理免费档全开](https://www.aiworkhard.com/a/204) `可用·免卡` — Kernel 是给 AI agent 用的云浏览器，每个 Chromium 跑在独立微虚拟机里，Playwright/CDP/电脑控制/MCP 接入。官网文档定价：Free 档 $… · 12-22
