@@ -4,10 +4,11 @@
 
 > 免费开源工具精选 · 资料整理自 **AI很忙**。
 > 完整清单（全部分类）见主仓库：[aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **36** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **37** 条
 
-### 免费工具大全（36 条）
+### 免费工具大全（37 条）
 
+- [PixelVault 免费图床：每月 500 次上传+200MB 免卡，无 Key 也能传图拿 CDN 链接](https://www.aiworkhard.com/a/232) `已核实 · 免卡` — PixelVault 是给开发者和 AI agent 用的媒体托管（图床）：上传图片、MP4、音频、PDF，返回 CDN 直链，还带 URL 参数改尺寸/转格式、MCP 和 CLI… · 12-30
 - [Confident AI 免费 LLM 评估：Forever $0 免卡，每周 5 次测试+每月 1GB trace](https://www.aiworkhard.com/a/223) `已核实 · 免卡` — Confident AI 是开源评估框架 DeepEval 背后的云平台：LLM 单元/回归测试、开发与 CI/CD 里跑评估、链路追踪（tracing）、提示词版本、云端数据集。… · 12-28
 - [Langfuse 免费 LLM 观测：每月 5 万 units 免卡，agent 每一步都记账，还能 MIT 自托管](https://www.aiworkhard.com/a/219) `已核实 · 免卡` — Langfuse 是开源的 LLM/agent 观测与评估平台：记录每次模型调用、工具调用、检索步骤的 trace（链路追踪），统计 Token 和成本，管理提示词版本，跑评估和数… · 12-27
 - [Firecrawl 免费抓网页 API：每月 1,000 credits 免卡，约 1,000 页或 500 次搜索给 agent 用](https://www.aiworkhard.com/a/218) `已核实 · 免卡` — Firecrawl 是给 AI agent 用的网页数据 API：把网页抓成干净的 Markdown/JSON（Scrape）、整站爬取（Crawl）、列站点地图（Map）、联网搜… · 12-27
